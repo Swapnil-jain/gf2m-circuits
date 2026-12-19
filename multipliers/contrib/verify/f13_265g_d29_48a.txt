@@ -1,0 +1,2 @@
+{'AND': 48, 'XOR': 217, 'XNOR': 0, 'NOT': 0, 'total': 265, 'live': 265, 'depth': 29}
+{'reference_spot': True, 'symbolic': True, 'exhaustive': True, 'controls': (26, 26, []), 'ok': True, 'secs': 1.79}
